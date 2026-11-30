@@ -20,28 +20,38 @@ sides to ten digits.
 
 ## In plain words
 
-A spinning black hole has a mass M and an angular momentum J. Einstein's theory allows J/M² up to 1 for a black hole
-that has settled down. Computer simulations need a starting snapshot of the black hole, and a common recipe for a
-spinning one, due to Bowen and York, cannot reach 1. Numerical work since 1990 pointed to a ceiling near 0.928 (first
-printed in 2002), and a 2008 study gave 0.928200.
+**The big question.** How fast can a black hole spin? Einstein's theory allows J/M² (angular momentum over mass squared)
+up to 1 for a black hole that has settled down. Simulations start from a snapshot, and the common Bowen-York recipe for
+a spinning one cannot reach 1. Where exactly is its ceiling?
 
-We certified the ceiling. For every setting up to j ≈ 12,000 we trapped the mass between guaranteed bounds, and beyond
-that we bounded the spin from above, so every bound is a proof, not an estimate. The spin ratio grows as one parameter, the "bare mass", shrinks,
-but no setting reaches the top. In the limit the black hole becomes an infinitely long throat. We measured that limit
-directly: J/M² lies between 0.92820045875619 and 0.92820045878266.
+**The picture.** A ladder climbing toward a loft hatch it never quite reaches. Each rung is one setting of the recipe:
+the smaller its "bare mass", the higher the spin. We weigh rungs on a certified scale: the true solution is trapped
+between two functions, one proved below it and one above, whose behaviour far away bounds the mass. The rungs only go up (this
+follows from lemmas of Dain and Gabach Clement), and 22 weighed rungs give straight-line bounds that cap every rung at
+once. Then we measure the hatch itself. **Where the picture breaks.** The ceiling is not a top rung: it is a different
+object, an infinitely long throat (the limit of zero bare mass), with its own certificate.
+
+**The surprise.** The top is never reached: every setting can be beaten. Yet the ceiling is a real object, and one
+certified curve drawn on the throat pins its spin from both sides to ten digits.
+
+**What was missing.** As far as our dated search found (to 14 November 2026), the ceiling was in print only as numerical
+results: near 0.928 (pointed to since 1990, first printed in 2002) and 0.928200 (2008). Whether the throat has a
+horizon was left open by Dain and Gabach Clement in 2008.
+
+**Where we are.** J/M² always stays below 0.9282004588 and, for a small enough bare mass, rises above 0.9282004587, so
+the ceiling rounds to 0.928200 and is never reached. The throat is certified between 0.92820045875619 and
+0.92820045878266, and we prove by hand that it has no horizon at all (numerics already pointed that way). Every
+certificate run was a sealed test: 16 held and 1 failed (its tightened rerun held, with a thin margin). Blind seats with
+their own code reproduced the key numbers, and fifteen internal hostile referee reports went over the work: internal,
+AI-assisted checks, not external peer review. Not covered: a certified area-spin constant, the throat exponent (a
+conjecture), boosted data, binaries, Kerr, the evolution.
 
 ![Three nested certified windows for the spin ceiling: P2d, P2e inside it, and the endless throat's window inside that](figures/pinning-the-ceiling.svg)
 
 *Pinning the ceiling. Three certified windows for the same number, each inside the one before (J/M² − 0.9282, in billionths): the earlier certificate P2d, [0.9282003665, 0.9282009626]; the final certificate P2e, [0.9282004538, 0.9282004687], enough to round the ceiling to 0.928200; the endless throat certified directly (B3T), [0.92820045875619, 0.92820045878266], 2.6 × 10⁻¹¹ wide. Ends rounded outward.*
 
-Along the way we proved four facts by hand. The mass is a convex curve with no kinks in the bare mass. The mass of the
-limiting throat is fixed by one curve on a sphere. For any finite bare mass the black hole's surface sits exactly at
-the throat, with no other candidate. The limiting throat has no horizon at all, a question Dain and Gabach Clement left
-open in 2008 (numerics already pointed that way).
-
-**The idea in one picture.** A ladder whose rungs climb toward a ceiling. We weigh every rung with a certified scale,
-prove that the rungs only go up, and then measure the ceiling itself. **Where the picture breaks.** The ceiling is not
-a top rung. It is a different object, the infinite throat, and it needs its own certificate.
+**Why it matters.** Anyone who starts a simulation from a single, non-boosted Bowen-York spinning black hole now has a
+computer-proved limit on its spin, and a tool that gives the mass at any setting with a guarantee.
 
 ## At a glance
 
