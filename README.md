@@ -20,38 +20,35 @@ sides to ten digits.
 
 ## In plain words
 
-**The big question.** How fast can a black hole spin? Einstein's theory allows J/M² (angular momentum over mass squared)
-up to 1 for a black hole that has settled down. Simulations start from a snapshot, and the common Bowen-York recipe for
-a spinning one cannot reach 1. Where exactly is its ceiling?
+**The big question.** How fast can a black hole spin? Einstein's theory allows a settled black hole a spin of up to 1 on
+the natural scale (angular momentum divided by mass squared). Simulations start from a snapshot, and a widely used
+recipe for a spinning one, by Bowen and York, cannot reach 1. Where is its ceiling?
 
 **The picture.** A ladder climbing toward a loft hatch it never quite reaches. Each rung is one setting of the recipe:
-the smaller its "bare mass", the higher the spin. We weigh rungs on a certified scale: the true solution is trapped
-between two functions, one proved below it and one above, whose behaviour far away bounds the mass. The rungs only go up (this
-follows from lemmas of Dain and Gabach Clement), and 22 weighed rungs give straight-line bounds that cap every rung at
-once. Then we measure the hatch itself. **Where the picture breaks.** The ceiling is not a top rung: it is a different
-object, an infinitely long throat (the limit of zero bare mass), with its own certificate.
+the lower its "bare mass", the higher the spin. We weigh rungs on a certified scale, trapping each true answer between a
+proven lower and upper bound. The rungs only go up (lemmas of Dain and Gabach Clement), and straight lines through 22
+weighed rungs cap all of them at once. Then we measure the hatch itself. **Where the picture breaks.** The ceiling is
+not a top rung but a different object, an infinitely long throat, with its own certificate.
 
-**The surprise.** The top is never reached: every setting can be beaten. Yet the ceiling is a real object, and one
-certified curve drawn on the throat pins its spin from both sides to ten digits.
+**The surprise.** The top is never reached: every setting can be beaten, yet the ceiling is a real shape. We also prove
+that this throat has no horizon at all, as numerics and Dain and Gabach Clement expected; they left the proof open in 2008.
 
-**What was missing.** As far as our dated search found (to 14 November 2026), the ceiling was in print only as numerical
-results: near 0.928 (pointed to since 1990, first printed in 2002) and 0.928200 (2008). Whether the throat has a
-horizon was left open by Dain and Gabach Clement in 2008.
+**What was missing.** A ceiling near 0.928 was known from simulations (printed as 0.928 in 2002 and as 0.928200 in
+2008), but as far as our dated search found, only as numerical results.
 
-**Where we are.** J/M² always stays below 0.9282004588 and, for a small enough bare mass, rises above 0.9282004587, so
-the ceiling rounds to 0.928200 and is never reached. The throat is certified between 0.92820045875619 and
-0.92820045878266, and we prove by hand that it has no horizon at all (numerics already pointed that way). Every
-certificate run was a sealed test: 16 held and 1 failed (its tightened rerun held, with a thin margin). Blind seats with
-their own code reproduced the key numbers, and fifteen internal hostile referee reports went over the work: internal,
-AI-assisted checks, not external peer review. Not covered: a certified area-spin constant, the throat exponent (a
-conjecture), boosted data, binaries, Kerr, the evolution.
+**Where we are.** The ceiling is **0.928200** to six digits, and no setting reaches it. Computer-assisted, checked by
+blind seats (separate programs written without seeing ours) and internal AI-assisted referees, not peer reviewed; full
+limits below.
 
 ![Three nested certified windows for the spin ceiling: P2d, P2e inside it, and the endless throat's window inside that](figures/pinning-the-ceiling.svg)
 
 *Pinning the ceiling. Three certified windows for the same number, each inside the one before (J/M² − 0.9282, in billionths): the earlier certificate P2d, [0.9282003665, 0.9282009626]; the final certificate P2e, [0.9282004538, 0.9282004687], enough to round the ceiling to 0.928200; the endless throat certified directly (B3T), [0.92820045875619, 0.92820045878266], 2.6 × 10⁻¹¹ wide. Ends rounded outward.*
 
-**Why it matters.** Anyone who starts a simulation from a single, non-boosted Bowen-York spinning black hole now has a
-computer-proved limit on its spin, and a tool that gives the mass at any setting with a guarantee.
+**Why it matters.** Anyone who starts a simulation of a single, non-moving black hole from this recipe (exact conditions in
+"At a glance"; binaries and moving black holes are not covered) now has a computer-proved limit on its spin.
+
+**If you want to build on this.** Re-run the checks behind the ceiling (about 30 minutes on one core):
+`python tools/reproduce.py` (details in [tools/reproduce.md](tools/reproduce.md)).
 
 ## At a glance
 
