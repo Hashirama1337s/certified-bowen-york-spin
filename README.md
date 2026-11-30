@@ -8,7 +8,7 @@ rises above 0.9282004587.**
 
 Moki & Julio · 2026 · version 1.0.1
 
-**Read** [paper.md](paper.md) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
 
 **The magic trick.** The fastest-spinning member of this family does not exist: every member can be beaten. Yet the
 ceiling is a real object, an endless throat, and one certified function drawn on that throat pins its spin from both
