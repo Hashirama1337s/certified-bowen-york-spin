@@ -4,7 +4,9 @@ title: "Certified spin, mass and horizons of the Bowen-York spinning puncture fa
 authors:
   - name: "Moki & Julio"
 version: "1.0.1"
+date-released: "2026-11-17"
 doi: "10.5281/zenodo.24233955"
+repository-code: "https://github.com/Hashirama1337s/certified-bowen-york-spin"
 license: CC-BY-4.0
 keywords:
   - Bowen-York initial data

@@ -140,7 +140,7 @@ compute at μ = 1, J = j/4. In Cook and York's units, a = μ/2 and J/a² = j (Se
   (Dain-Gabach Clement p. 5). Equivalently M_ADM = μ + (1/(2π)) ∫ S Φ^-7 dx. (Dain-Gabach Clement eq. (13) prints the
   prefactor 1/(4π); with M = μ + 2 lim r u it must be 1/(2π), as in Brandt-Brügmann eq. (16) at first order; Section 10.)
 
-**Lemma G (Green representation).** For μ > 0, u_μ = N[g_μ] with g_μ = S Φ_μ^-7 and N[g](x) = (1/(4π)) ∫ g(y)/|x − y| dy;
+**Lemma G (Green representation).** For μ > 0, u_μ = N[g_μ] with g_μ = S Φ_μ^-7 and N\[g](x) = (1/(4π)) ∫ g(y)/|x − y| dy;
 lim r u_μ = (1/(4π)) ∫ g_μ. Proof: g_μ ≤ S (2r/μ)^7 = O(r) near 0 (Lipschitz) and g_μ ≤ S = O(r^-6) at infinity, so
 N[g_μ] is C², decays and solves ΔN = −g_μ; u − N[g_μ] is harmonic on R³ and tends to 0, hence vanishes. For the tail,
 split at |y| = |x|/2: dominated convergence on the inner part and g ≤ C|y|^-6 on the outer part (O(|x|^-3)). At leading
@@ -794,7 +794,7 @@ h = O(r^-1/2) = o(r^-1) at 0 (u_0 = O(r^-1/2) by the upper barrier), and h → 0
 singularity at 0 is removable (a harmonic function in a punctured ball that is o(r^-1) extends harmonically), and by
 Liouville h ≡ 0. (Alternatively, u_μ = N[g_μ] and monotone convergence give u_0 = N[g_0] directly.)
 
-(iii) ∇N[g](x) = −(1/(4π)) ∫ g(y)(x − y)/|x − y|³ dy. For |y| < |x|/2, |x|² x̂·(x − y)/|x − y|³ → 1 boundedly, so dominated
+(iii) ∇N\[g](x) = −(1/(4π)) ∫ g(y)(x − y)/|x − y|³ dy. For |y| < |x|/2, |x|² x̂·(x − y)/|x − y|³ → 1 boundedly, so dominated
 convergence gives |x|² x̂·∇N → −(1/(4π)) ∫ g_0 = −M_0/2. For |y| ≥ |x|/2, g_0(y) ≤ C|y|^-6 gives a contribution
 O(|x|^-5) to |∇N|, hence O(|x|^-3) after multiplying by |x|². The tangential part is bounded by
 (C/|x|³) ∫ g_0(y)|y| dy + O(|x|^-5), and ∫ g_0|y| < ∞. Finally r u_0 → M_0/2 uniformly (Proposition 3), which gives the

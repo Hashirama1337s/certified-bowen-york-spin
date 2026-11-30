@@ -180,12 +180,13 @@ What this work leaves open, and what we noticed along the way but did not follow
 Moki & Julio (2026). Certified spin, mass and horizons of the Bowen-York spinning puncture family. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.24233955
 ```
 
-The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.24233956. Machine-readable: [CITATION.cff](CITATION.cff). Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
+The DOI always resolves to the newest archived version. Version 1.0.1 is 10.5281/zenodo.24318269; version 1.0 is 10.5281/zenodo.24233956. Machine-readable: [CITATION.cff](CITATION.cff). Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
 
 v1.0.1: adds Open doors and figures; corrections dated 2026-11-17; no change to the certified results. Correction 2026-11-17: the "Re-run" and "Reproduce" links pointed to `code/RUN.md`, which never existed in this repository; they now point to [tools/reproduce.md](tools/reproduce.md).
 
 ## Related projects
 
+- [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): Don Page's 1978 instanton has exactly one unstable direction, proved with two replayable certificates (DOI 10.5281/zenodo.24638248)
 - [certified-page-time](https://github.com/Hashirama1337s/certified-page-time): certified Page evaporation constants (entropy ratio and Page time) of a Schwarzschild black hole emitting photons and gravitons
 - [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman): a certified Evans-Coleman critical solution of radiation collapse, with exactly one growing spherical mode
 - [certified-kummer-k3](https://github.com/Hashirama1337s/certified-kummer-k3): a certified closeness bound for a Kummer K3 surface
