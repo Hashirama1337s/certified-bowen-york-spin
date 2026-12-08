@@ -72,6 +72,10 @@ limits below.
 - **Conditions.** Ball arithmetic (arb) is trusted. Existence of the solution for μ > 0 is cited. A few standard
   analysis facts are used without opening a textbook; the maximum principles are proved in the paper.
 
+Every sealed test, failures included:
+
+![Scorecard: of seventeen sealed tests, sixteen held and one failed, with none void](scorecard.svg)
+
 ## What we do not claim
 
 - No certified area-spin constant. The probe value A_0/(8πJ) ≈ 1.1991 is not certified; A ≥ 8π|J| is Dain and Reiris's
