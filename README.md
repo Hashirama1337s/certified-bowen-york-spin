@@ -20,35 +20,48 @@ sides to ten digits.
 
 ## In plain words
 
-**The big question.** How fast can a black hole spin? Einstein's theory allows a settled black hole a spin of up to 1 on
+**The question.** How fast can a black hole spin? Einstein's theory allows a settled black hole a spin of up to 1 on
 the natural scale (angular momentum divided by mass squared). Simulations start from a snapshot, and a widely used
 recipe for a spinning one, by Bowen and York, cannot reach 1. Where is its ceiling?
 
-**The picture.** A ladder climbing toward a loft hatch it never quite reaches. Each rung is one setting of the recipe:
-the lower its "bare mass", the higher the spin. We weigh rungs on a certified scale, trapping each true answer between a
-proven lower and upper bound. The rungs only go up (lemmas of Dain and Gabach Clement), and straight lines through 22
-weighed rungs cap all of them at once. Then we measure the hatch itself. **Where the picture breaks.** The ceiling is
-not a top rung but a different object, an infinitely long throat, with its own certificate.
+**The analogy.** A ladder climbing toward a loft hatch it never quite reaches. Each rung is one setting of the recipe:
+the lower its "bare mass" (the recipe's mass dial), the higher the spin. We weigh rungs on a certified scale, trapping
+each true answer between a proven lower and upper bound. The rungs only go up (lemmas of Dain and Gabach Clement), and
+straight lines through 22 weighed rungs cap all of them at once, so no rung, weighed or not, can poke above the cap.
+Then we measure the hatch itself. Where the picture breaks: the ceiling is not a top rung but a different object, an
+infinitely long throat, with its own certificate.
 
 **The surprise.** The top is never reached: every setting can be beaten, yet the ceiling is a real shape. We also prove
-that this throat has no horizon at all, as numerics and Dain and Gabach Clement expected; they left the proof open in 2008.
+that this throat has no horizon at all (no surface that light cannot escape from), as numerics and Dain and Gabach
+Clement expected; they left the proof open in 2008.
 
-**What was missing.** A ceiling near 0.928 was known from simulations (printed as 0.928 in 2002 and as 0.928200 in
+**What nobody knew.** A ceiling near 0.928 was known from simulations (printed as 0.928 in 2002 and as 0.928200 in
 2008), but as far as our dated search found, only as numerical results.
 
-**Where we are.** The ceiling is **0.928200** to six digits, and no setting reaches it. Computer-assisted, checked by
-blind seats (separate programs written without seeing ours) and internal AI-assisted referees, not peer reviewed; full
-limits below.
+**Where we are.** The ceiling is **0.928200** to six digits, and no setting reaches it: the spin always stays below
+0.9282004588 and, for a small enough bare mass, rises above 0.9282004587. Every certificate run was a sealed test (the
+prediction and its pass bar hashed before the run): 16 held and 1 FAILED. The miss is one blind check of the top rung
+(REP6), FAILED as sealed; a tightened re-run under a new seal (REP6b) held, with a thin margin. One extra probe, stated
+in advance but never sealed (B4x), FAILED as written and is not counted. Blind seats (separate programs written without
+seeing ours) reproduced the masses, the ceiling decision and the throat's spin. There were fifteen internal hostile referee
+reports, which are not external peer review; full limits below.
+
+**Why it matters.** Anyone who starts a simulation of a single, non-moving black hole from this recipe (exact
+conditions in "At a glance"; binaries and moving black holes are not covered) now has a proved limit on its spin.
+
+**Magic-trick line.** The fastest-spinning member of this family does not exist: every member can be beaten. Yet the
+ceiling is a real object, an endless throat, and its spin is pinned from both sides to ten digits.
+
+**Ceiling line.** One recipe, one non-moving black hole: no boosted data, binaries, Kerr or evolution; the law for how
+fast the spin nears its ceiling is a conjecture with one sealed numerical check, and the area-spin constant is not
+certified.
+
+If you want to build on this, re-run the checks behind the ceiling (about 30 minutes on one core) with
+`python tools/reproduce.py` (details in [tools/reproduce.md](tools/reproduce.md)).
 
 ![Three nested certified windows for the spin ceiling: P2d, P2e inside it, and the endless throat's window inside that](figures/pinning-the-ceiling.svg)
 
 *Pinning the ceiling. Three certified windows for the same number, each inside the one before (J/M² − 0.9282, in billionths): the earlier certificate P2d, [0.9282003665, 0.9282009626]; the final certificate P2e, [0.9282004538, 0.9282004687], enough to round the ceiling to 0.928200; the endless throat certified directly (B3T), [0.92820045875619, 0.92820045878266], 2.6 × 10⁻¹¹ wide. Ends rounded outward.*
-
-**Why it matters.** Anyone who starts a simulation of a single, non-moving black hole from this recipe (exact conditions in
-"At a glance"; binaries and moving black holes are not covered) now has a computer-proved limit on its spin.
-
-**If you want to build on this.** Re-run the checks behind the ceiling (about 30 minutes on one core):
-`python tools/reproduce.py` (details in [tools/reproduce.md](tools/reproduce.md)).
 
 ## At a glance
 
