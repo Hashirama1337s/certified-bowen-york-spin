@@ -22,6 +22,25 @@ sides to ten digits.
 
 ## In plain words
 
+**The question.** How fast can a black hole spin? Einstein's theory allows a settled one a spin of up to 1 on the natural scale. Simulations often start from a recipe by Bowen and York that cannot reach 1. Where does the recipe stop?
+
+**The analogy.** Picture a ladder climbing towards a loft hatch it never quite reaches. Each rung is one setting of the recipe, and higher rungs spin faster. We weigh 22 rungs on a certified scale, use them to cap all the others, and then measure the hatch itself.
+
+**The surprise.** The top is never reached. Every setting can be beaten by another, yet the ceiling is a real object: an infinitely long throat in space. We also prove that this throat has no horizon.
+
+**What nobody knew.** A ceiling near 0.928 was known from simulations since 2002. As far as our dated search found, nobody had proved it.
+
+**Where we are.** The ceiling is 0.928200 to six digits, and no setting reaches it. Of the sealed certificate runs, 16 held and 1 failed; a tightened re-run of that one held. Not yet reviewed by a human expert.
+
+**Why it matters.** Anyone who starts a simulation of a single, non-moving black hole from this recipe now has a proved limit on its spin.
+
+**Magic-trick line.** The fastest spinner in this family does not exist, and we can still tell you its speed.
+
+**Ceiling line.** One recipe and one non-moving black hole. Pairs of black holes, moving ones and what happens later are not covered.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** How fast can a black hole spin? Einstein's theory allows a settled black hole a spin of up to 1 on
 the natural scale (angular momentum divided by mass squared). Simulations start from a snapshot, and a widely used
 recipe for a spinning one, by Bowen and York, cannot reach 1. Where is its ceiling?
@@ -57,6 +76,8 @@ ceiling is a real object, an endless throat, and its spin is pinned from both si
 **Ceiling line.** One recipe, one non-moving black hole: no boosted data, binaries, Kerr or evolution; the law for how
 fast the spin nears its ceiling is a conjecture with one sealed numerical check, and the area-spin constant is not
 certified.
+
+</details>
 
 If you want to build on this, re-run the checks behind the ceiling (about 30 minutes on one core) with
 `python tools/reproduce.py` (details in [tools/reproduce.md](tools/reproduce.md)).
