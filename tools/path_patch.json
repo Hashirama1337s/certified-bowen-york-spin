@@ -96,6 +96,14 @@
     "E3 x6"
    ]
   },
+  "code/gravity_engine_v1/lichnerowicz_axisym.py": {
+   "original_sha256": "be006193891e5dc914002f601f3251d30701fbfd3e5f6a518f5f81758570f933",
+   "patched_sha256": "5e09ad086fdaa91c77253dc92dec501fc3d3ebd69d784231b269c938bd15558c",
+   "pinned": true,
+   "entries": [
+    "E3 x3"
+   ]
+  },
   "code/p1.py": {
    "original_sha256": "23c6cbfdae63d819bbb75a5da75bece0d1c6e65c77ca36846448652626fa810f",
    "patched_sha256": "af94ebf0536045b09719dd95915f25473629d7f0cc40eb1a56bc87bd7a87cf74",

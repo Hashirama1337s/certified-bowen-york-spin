@@ -45,3 +45,13 @@ Repository-level notes (added when this repository was assembled):
   version 2 (sha256 3659ae21...), the one P2c ran on; version 2 changed only the floating-point fit operators above
   N = 100 (proof path unchanged), and its own test suite reproduces the P2a and P2b nodes. A re-run of P2b from this
   repository therefore uses version 2 (`tools/reproduce.md`).
+- Engine module version 1 is now shipped as `code/gravity_engine_v1/lichnerowicz_axisym.py`. P2b (seal eba765ebe0) is
+  the result that used it. On 23 December 2026 the P2b script was run again with version 1 at four of its 100 nodes,
+  j = 10, 30, 100 and 1000, and compared with the recorded P2b result: all 21 recorded fields are identical at each
+  node. This compares version 1 with the P2b record. It is not a comparison of version 1 with version 2.
+- REP6b (seal 3e929bb723) has an ordering slip: `rep6b.py` was last saved at 19:37:29 UTC on 14 November 2026, after
+  its main, tangent and control certificates had been written (from 19:16:01 UTC on) and one second before the result
+  file; on 23 December 2026 the final script was used to rerun the main solution, the N = 200 tangent, all five
+  certificates (main, both tangents, KT and KZ) and the scoring, and everything agrees with the record apart from run
+  times; the floating-point starting solution of the N = 160 convergence check was reused from the record, and the two
+  extra 384-bit repeat certificates were not rerun.

@@ -1,7 +1,7 @@
 # CLAIMS: every claim with its status, and every number with its source
 
 Status labels: **CERTIFIED** = computer-assisted enclosure (exact rationals + outward ball arithmetic) from a sealed run;
-**PROVED** = written proof checked by at least one hostile referee seat; **CITED** = taken from an opened source (locator
+**PROVED** = written proof checked by at least one strict referee seat; **CITED** = taken from an opened source (locator
 in paper.md, References); **PROBE** = numerical value without an enclosure, or an enclosure from an unsealed run.
 Seal ids are the lab ledger's claim hashes; referee seats are named by their letter (H ... V). Source files are the lab
 file names; the repository copies them under `results/` and `code/`.

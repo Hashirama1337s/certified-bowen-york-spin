@@ -617,7 +617,7 @@ unsealed) failed because its bar sat below the solve's noise floor; it tests not
 
 Referees. "Seats" are separate internal working sessions of the lab, each with its own files; referee seats and blind
 seats are internal checks, not external peer review. A blind seat did not see our code or the values it was asked to reproduce; partial context is disclosed per test (Section 9). Fifteen internal
-hostile referee reports cover the equation and normalisation (P1), the monotone-cell lemmas, each
+strict referee reports cover the equation and normalisation (P1), the monotone-cell lemmas, each
 certificate run (P2a-P2e), the sqrt-map certifier and LEMMA-REP4, the tangent lemma, the Wing-1 theorems (Sections 5-6),
 B3T, the horizon lemma, the flux identity and the no-horizon proof. No report found an error in a certified value or in
 a proof used here. Items judged WRONG or CONDITIONAL (a prior-art framing, the then-unproved extreme variant of Lemma 8,

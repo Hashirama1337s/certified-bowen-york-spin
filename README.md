@@ -12,7 +12,7 @@ Moki & Julio · 2026 · version 1.0.1
 
 **Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
 
-**The magic trick.** The fastest-spinning member of this family does not exist: every member can be beaten. Yet the
+**The magic trick.** The fastest-spinning member of this family does not exist: every member can be improved on. Yet the
 ceiling is a real object, an endless throat, and one certified function drawn on that throat pins its spin from both
 sides to ten digits.
 
@@ -26,7 +26,7 @@ sides to ten digits.
 
 **The analogy.** Picture a ladder climbing towards a loft hatch it never quite reaches. Each rung is one setting of the recipe, and higher rungs spin faster. We weigh 22 rungs on a certified scale, use them to cap all the others, and then measure the hatch itself.
 
-**The surprise.** The top is never reached. Every setting can be beaten by another, yet the ceiling is a real object: an infinitely long throat in space. We also prove that this throat has no horizon.
+**The surprise.** The top is never reached. Every setting can be improved on by another, yet the ceiling is a real object: an infinitely long throat in space. We also prove that this throat has no horizon.
 
 **What nobody knew.** A ceiling near 0.928 was known from simulations since 2002. As far as our dated search found, nobody had proved it.
 
@@ -52,7 +52,7 @@ straight lines through 22 weighed rungs cap all of them at once, so no rung, wei
 Then we measure the hatch itself. Where the picture breaks: the ceiling is not a top rung but a different object, an
 infinitely long throat, with its own certificate.
 
-**The surprise.** The top is never reached: every setting can be beaten, yet the ceiling is a real shape. We also prove
+**The surprise.** The top is never reached: every setting can be improved on, yet the ceiling is a real shape. We also prove
 that this throat has no horizon at all (no surface that light cannot escape from), as numerics and Dain and Gabach
 Clement expected; they left the proof open in 2008.
 
@@ -64,13 +64,13 @@ Clement expected; they left the proof open in 2008.
 prediction and its pass bar hashed before the run): 16 held and 1 FAILED. The miss is one blind check of the top rung
 (REP6), FAILED as sealed; a tightened re-run under a new seal (REP6b) held, with a thin margin. One extra probe, stated
 in advance but never sealed (B4x), FAILED as written and is not counted. Blind seats (separate programs written without
-seeing ours) reproduced the masses, the ceiling decision and the throat's spin. There were fifteen internal hostile referee
+seeing ours) reproduced the masses, the ceiling decision and the throat's spin. There were fifteen internal strict referee
 reports, which are not external peer review; full limits below.
 
 **Why it matters.** Anyone who starts a simulation of a single, non-moving black hole from this recipe (exact
 conditions in "At a glance"; binaries and moving black holes are not covered) now has a proved limit on its spin.
 
-**Magic-trick line.** The fastest-spinning member of this family does not exist: every member can be beaten. Yet the
+**Magic-trick line.** The fastest-spinning member of this family does not exist: every member can be improved on. Yet the
 ceiling is a real object, an endless throat, and its spin is pinned from both sides to ten digits.
 
 **Ceiling line.** One recipe, one non-moving black hole: no boosted data, binaries, Kerr or evolution; the law for how
@@ -102,7 +102,7 @@ If you want to build on this, re-run the checks behind the ceiling (about 30 min
   0.928200 are in print as numerical results.
 - **Checked.** Every certificate run was a sealed test (16 HOLD, 1 FAILED); the probe values are unsealed and labelled.
   Masses, the supremum decision and the extreme spin were each reproduced by blind seats with independent code.
-  Fifteen internal hostile referee reports (not external peer review), plus one on this release text. A clean-room
+  Fifteen internal strict referee reports (not external peer review), plus one on this release text. A clean-room
   reproduction from the repository alone (re-running the P2c ceiling assembly, B2V, B3T, FLUXT and the full P2e
   certificate; the other stages ship their recorded outputs) ended with "ALL CHECKS PASS". Lean checks one cell inequality.
 - **Conditions.** Ball arithmetic (arb) is trusted. Existence of the solution for μ > 0 is cited. A few standard
