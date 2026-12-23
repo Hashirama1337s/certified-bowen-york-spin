@@ -4,6 +4,8 @@
 carries a guaranteed error bar, that its J/M² always stays below 0.9282004588 and, for a small enough bare mass,
 rises above 0.9282004587.**
 
+![The spin ceiling: How fast can one family of computer-built black holes spin? 0.928200, the ceiling on J/M², to six digits.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24233955](brand/doi.svg)](https://doi.org/10.5281/zenodo.24233955) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1
